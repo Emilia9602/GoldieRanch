@@ -1,0 +1,23 @@
+@theme {
+    /* Backgrounds */
+    --color-background: #FAF6EE;
+    --color-surface: #FAF7F2;
+    --color-image-background: #F3EFE7;
+
+    /* Text */
+    --color-text-primary: #342D26;
+    --color-text-secondary: #6B5D48;
+    --color-text-body: #6B625A;
+    --color-text-hover: #6F4E2E;
+
+    /* Accent and borders */
+    --color-accent: #8C6843;
+    --color-border: #D9BE95;
+    --color-hover-background: #CFB58C;
+    --color-thumbnail-border: #E5DFD5;
+
+    /* Status colors */
+    --color-error-background: #F4DADA;
+    --color-error: #9B6257;
+    --color-not-found-background: #EFE4D2;
+}
